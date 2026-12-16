@@ -8,7 +8,7 @@ const KONTAK = {
   email: "ramadhanmilham354@gmail.com",
   instagram: "mllham12",
   instagramBisnis: "miphograf.id",
-  tiktok: "",                        // isi username TikTok tanpa @, contoh: "miphogame"
+  tiktok: "miphogame",                      // isi username TikTok tanpa @, contoh: "miphogame"
   youtube: "",
   linkedin: "https://www.linkedin.com/in/milham-ramadhan",                       // isi link channel YouTube kalau ada
 };
