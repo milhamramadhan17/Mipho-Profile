@@ -9,7 +9,8 @@ const KONTAK = {
   instagram: "mllham12",
   instagramBisnis: "miphograf.id",
   tiktok: "",                        // isi username TikTok tanpa @, contoh: "miphogame"
-  youtube: "",                       // isi link channel YouTube kalau ada
+  youtube: "",
+  linkedin: "https://www.linkedin.com/in/milham-ramadhan",                       // isi link channel YouTube kalau ada
 };
 
 /* Kategori filter arsip video */
@@ -25,7 +26,7 @@ const KATEGORI = {
    cut = video aslinya lebih panjang, yang ditampilkan cuplikan. */
 const VIDEO = [
   { v: "tersirat-trailer", t: "Trailer Film Pendek \"Tersirat\"", k: "film", d: "Nasa Production. Saya sebagai produser: mengatur tim, jadwal, dan anggaran produksi." },
-  { v: "wayang-uwuh", t: "Film Pendek \"Wayang Uwuh\"", k: "film", cut: true, d: "Cuplikan dari film pendek berdurasi 15 menit." },
+  { v: "wayang-uwuh", t: "Film Tugas Akhir: Wayang Uwuh", k: "film", cut: true, d: "Cuplikan film tugas akhir berdurasi 15 menit. Saya sebagai operator audio dan editor audio pascaproduksi." },
   { v: "ilm-judi-online", t: "ILM: Bahaya Judi Online", k: "film", d: "Iklan layanan masyarakat 50 detik, versi mastering audio." },
   { v: "am-srawung-siraja", t: "After Movie Srawung Siraja 2023", k: "event", cut: true, d: "Dokumentasi dan after movie event." },
   { v: "am-pat-2023", t: "After Movie PAT 2023 (Clasyik)", k: "event", cut: true, d: "After movie acara." },
@@ -89,15 +90,22 @@ const FOTO = [
 ];
 
 const PENGALAMAN = [
+  { w: "Jun – Sep 2025", t: "Magang · PT Sinemaji Karya Andara (YouRock Studio), Jakarta Selatan", d: "Mengoperasikan kamera untuk konten ulasan perangkat profesional, menyiapkan kamera, lighting, dan studio sebelum take. Proyek: in-depth review Lumix S1II, OBSBOT Tail 2 (kamera PTZR), Godox RS60R, Typoch Simera-C, Hollyland Lark Max 2, Polar Pro × McKinnon Gold Mist Filter.", j: "Camera operator" },
+  { w: "2022 · sekarang", t: "Freelance · Miphograf.id, Yogyakarta", d: "Foto & video dokumentasi pernikahan dan acara (Pati, Kulon Progo, dan lainnya), beauty shoot, foto potret, serta pengambilan gambar dan editing video UKIN.", j: "Fotografer & videografer" },
   { w: "2026 · sekarang", t: "MiphoGame (TikTok)", d: "Membangun channel konten game Ragnarok & Albion Online dan live streaming.", j: "Content creator" },
-  { w: "Freelance", t: "Miphograf.id", d: "Foto & video wedding (Pati, Kulon Progo, dan lainnya), beauty shoot, foto potret studio, dan dokumentasi event.", j: "Fotografer & videografer" },
+  { w: "2023 – 2024", t: "MMTC TV · TV kampus, Sleman", d: "Terlibat di Refresh, Lensa Berita, TCA 2024, dan Goodies; mengemas program TV sampai siap tayang.", j: "Kru produksi" },
+  { w: "Siaran 2023 – 2024", t: "Program on-air kampus", d: "Muziek Aziek (radio, 2023) · Serba-Serbi Gen-Z (variety show TV, 2023) · Kawula Muda Anak Rantau (radio, 2024) · Indonesia Gencar Diskusi (talk show TV, 2024) · Hutan Bercerita (drama radio, 2024).", j: "Technical director · switcher · PD" },
+  { w: "Audio 2024 – 2025", t: "Kredit audio & pascaproduksi", d: "Carya Media (berita TV) · Refresh (program musik video) · Television Community Award 2024 · MMTC Media by Just Corp (simulasi TV) · Hidup di Tangan Sang Maestro (tugas akhir, operator audio & editor audio pascaproduksi).", j: "Chief audio · operator audio" },
   { w: "Event", t: "After movie & company profile", d: "Srawung Siraja 2023, PAT 2023, Pasanggiri ASAD Sleman, FASS 2024, Company Profile KMM Daerah Yogyakarta.", j: "Videografer & editor" },
   { w: "Film pendek", t: "\"Tersirat\" · Nasa Production", d: "Film pendek karya Purana Dalu, disutradarai Rafi Ramadhani. Film lengkapnya tayang di YouTube.", j: "Produser", link: "https://www.youtube.com/watch?v=PPzSnBdiHqs" },
   { w: "Film pendek", t: "Horor \"Togel\" · Purana Dalu", d: "Film pendek horor.", j: "Produser" },
   { w: "Film pendek", t: "Horor \"00:00 AM\"", d: "Film pendek horor.", j: "Lighting & audioman" },
   { w: "Konten", t: "Solo Camping: Basulingga", d: "Konten untuk tempat sewa alat mendaki/camping di Temanggung.", j: "Sutradara" },
-  { w: "Praktik TV", t: "Praktik Mandiri TV S-2: Muziek Aziek", d: "Produksi program musik televisi.", j: "Switcherman" },
-  { w: "Praktik Radio", t: "Praktik Mandiri Radio S-2: Muziek Aziek", d: "Produksi program musik radio.", j: "Program director" },
-  { w: "Kuliah", t: "STMM \"MMTC\" Yogyakarta", d: "Kuliah di bidang produksi media (kelas MATEKSTOSI). Motion graphic edukasi di halaman ini lahir dari tugas kuliah animasi & infografis.", j: "Mahasiswa" },
+  { w: "2019 – 2020", t: "Wakil Ketua Buku Tahunan · SMK Gading Mangu, Jombang", d: "Membantu ketua panitia mengoordinasikan tim kreatif, dokumentasi visual, dan operasional.", j: "Organisasi" },
   { w: "Bootcamp", t: "Binar Academy · Back End Java", d: "Menyelesaikan Challenge Gold dan Challenge Platinum (kelompok).", j: "Peserta" },
+];
+
+const PENDIDIKAN = [
+  { w: "2022 – 2026", t: "Sarjana Terapan (D4) Manajemen Teknik Studio Produksi", d: "Sekolah Tinggi Multi Media \"MMTC\" Yogyakarta · IPK 3,77 / 4,00 · sudah yudisium, menunggu wisuda." },
+  { w: "2017 – 2020", t: "SMK Gading Mangu Jombang", d: "Jurusan Multimedia." },
 ];

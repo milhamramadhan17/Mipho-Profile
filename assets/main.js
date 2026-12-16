@@ -53,6 +53,9 @@
       <div><h4>${esc(p.t)}</h4><p>${esc(p.d)}${p.link ? ` <a class="link" href="${p.link}" target="_blank" rel="noopener">Tonton ↗</a>` : ""}</p></div>
       <span class="job">${esc(p.j)}</span></div>`).join("");
 
+  $("#edu").innerHTML = PENDIDIKAN.map(p => `
+    <div class="tl rv"><span class="when">${esc(p.w)}</span><div><h4>${esc(p.t)}</h4><p>${esc(p.d)}</p></div><span class="job"></span></div>`).join("");
+
   /* ---------- Contact ---------- */
   const waText = encodeURIComponent("Halo Mipho, saya lihat portofoliomu dan ingin diskusi proyek.");
   $("#waBtn").href = `https://wa.me/${KONTAK.whatsapp}?text=${waText}`;
@@ -61,6 +64,7 @@
     tt && ["TikTok", "@" + tt, `https://www.tiktok.com/@${tt}`],
     ["Instagram", "@" + KONTAK.instagram, `https://instagram.com/${KONTAK.instagram}`],
     ["Instagram foto & video", "@" + KONTAK.instagramBisnis, `https://instagram.com/${KONTAK.instagramBisnis}`],
+    KONTAK.linkedin && ["LinkedIn", "M. Ilham Ramadhan", KONTAK.linkedin],
     KONTAK.youtube && ["YouTube", "Channel", KONTAK.youtube],
     ["Email", KONTAK.email, `mailto:${KONTAK.email}`],
   ].filter(Boolean);
