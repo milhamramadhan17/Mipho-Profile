@@ -45,7 +45,6 @@ const VIDEO = [
   { v: "mg-sampah", t: "Membuang Sampah Sembarangan", k: "mg", d: "Motion graphic lingkungan." },
   { v: "compro-kmm", t: "Company Profile KMM Daerah Yogyakarta", k: "konten", cut: true, d: "Video profil organisasi." },
   { v: "obb", t: "Video Promo New Opening (15 detik)", k: "konten", d: "Iklan pendek untuk pembukaan kedai." },
-  { v: "teaser-vertikal", t: "Teaser Vertikal", k: "konten", vert: true, d: "Teaser format 9:16." },
 ];
 
 const UNGGULAN = [

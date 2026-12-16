@@ -24,7 +24,6 @@ VIDEOS = [
     (P + r"\Video\FASS 2024.mov", "am-fass-2024", 0, 90),
     (P + r"\Video\After event Great.mp4", "am-great", 0, 90),
     (P + r"\Video\OBB FInish.mp4", "obb", 0, None),
-    (P + r"\Video\Teaser.mov", "teaser-vertikal", 0, None),
     # Wedding
     (P + r"\Wedding Video\Aviani & Wahyudi - Cinematic Wedding Video (Pati, 1 Febuari 2024) (1 mENIT).mov", "wedding-aviani-wahyudi", 0, None),
     (P + r"\Wedding Video\Teaser Wedding Yani & Tarno.mov", "wedding-yani-tarno", 0, None),
