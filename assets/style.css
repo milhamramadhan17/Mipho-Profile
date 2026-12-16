@@ -235,3 +235,5 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   .shots{grid-template-columns:repeat(2,1fr)}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+
+#mbody iframe{width:min(1100px,92vw);aspect-ratio:16/9;height:auto;border:0;border-radius:10px;background:#000;display:block}

@@ -99,3 +99,15 @@ const PENDIDIKAN = [
   { w: "2022 – 2026", t: "Sarjana Terapan (D4) Manajemen Teknik Studio Produksi", d: "Sekolah Tinggi Multi Media \"MMTC\" Yogyakarta · IPK 3,77 / 4,00 · sudah yudisium, menunggu wisuda." },
   { w: "2017 – 2020", t: "SMK Gading Mangu Jombang", d: "Jurusan Multimedia." },
 ];
+
+// Video YouTube: hasil magang (kanal GoenRock / YouRock Studio) dan siaran kampus
+const YOUTUBE = [
+  { id: "Zpw6UHs1srI", g: "Magang YouRock Studio", t: "Lumix S1II In-Depth Review", d: "Kanal Anggun Adi - GoenRock. Saya sebagai camera operator." },
+  { id: "chMGtyuUBwQ", g: "Magang YouRock Studio", t: "OBSBOT Tail 2 Review", d: "Kanal Anggun Adi - GoenRock. Saya sebagai camera operator." },
+  { id: "rFO1NHv_1TU", g: "Magang YouRock Studio", t: "Thypoch Simera C T1.5 Review", d: "Kanal Anggun Adi - GoenRock. Saya sebagai camera operator." },
+  { id: "W2opK-9Yzcg", g: "Siaran TV kampus", t: "Indonesia Gencar Diskusi (talk show, on air)", d: "Praktik Manarita × Matekstosi semester 5. Saya sebagai technical director." },
+  { id: "VbkGEd8unSg", g: "Siaran radio kampus", t: "Kawula Muda eps. Anak Rantau (on air)", d: "Program radio. Saya sebagai technical director." },
+  { id: "LqEd-O8XTtM", g: "Drama radio kampus", t: "Drama Radio \"Hutan Bercerita\"", d: "Praktik gabungan Manaprodsi & Matekstosi 2024. Saya sebagai technical director." },
+  { id: "w7tRE0vXCcc", g: "Simulasi TV kampus", t: "MMTC Media by Just Corp (on air)", d: "Siaran simulasi TV. Saya sebagai chief audio." },
+  { id: "TkQoAgyLR4o", g: "Event MMTC TV", t: "Television Community Awards 2024", d: "Puncak acara TCA 2024 - Youforia. Saya sebagai kru audio." },
+];

@@ -56,6 +56,12 @@
   $("#edu").innerHTML = PENDIDIKAN.map(p => `
     <div class="tl rv"><span class="when">${esc(p.w)}</span><div><h4>${esc(p.t)}</h4><p>${esc(p.d)}</p></div><span class="job"></span></div>`).join("");
 
+  $("#yt").innerHTML = YOUTUBE.map(x => `
+    <article class="card" data-yt="${x.id}" data-title="${esc(x.t)}" data-desc="${esc(x.d)}">
+      <div class="thumb"><img loading="lazy" src="https://i.ytimg.com/vi/${x.id}/hqdefault.jpg" alt="${esc(x.t)}"><span class="dur">YouTube</span></div>
+      <div class="meta"><small>${esc(x.g)}</small><h4>${esc(x.t)}</h4></div>
+    </article>`).join("");
+
   /* ---------- Contact ---------- */
   const waText = encodeURIComponent("Halo Mipho, saya lihat portofoliomu dan ingin diskusi proyek.");
   $("#waBtn").href = `https://wa.me/${KONTAK.whatsapp}?text=${waText}`;
@@ -75,7 +81,9 @@
   const modal = $("#modal"), body = $("#mbody"), cap = $("#mcap");
   const open = el => {
     const t = el.dataset.title || "", d = el.dataset.desc || "";
-    body.innerHTML = el.dataset.video
+    body.innerHTML = el.dataset.yt
+      ? `<iframe src="https://www.youtube-nocookie.com/embed/${el.dataset.yt}?autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`
+      : el.dataset.video
       ? `<video src="${vid(el.dataset.video)}" poster="${poster(el.dataset.video)}" controls autoplay playsinline></video>`
       : `<img src="${el.dataset.img}" alt="${esc(t)}">`;
     cap.innerHTML = t ? `<b>${esc(t)}</b><span>${esc(d)}</span>` : "";
@@ -83,7 +91,7 @@
   };
   const close = () => { modal.classList.remove("open"); body.innerHTML = ""; document.body.style.overflow = ""; };
   document.addEventListener("click", e => {
-    const el = e.target.closest("[data-video],[data-img]");
+    const el = e.target.closest("[data-video],[data-img],[data-yt]");
     if (el && !modal.contains(el)) { e.preventDefault(); open(el); }
   });
   $("#mx").onclick = close;
@@ -98,7 +106,7 @@
     v.preload = "metadata"; v.src = vid(span.dataset.dur);
     v.onloadedmetadata = () => { span.textContent = (span.textContent ? "cuplikan · " : "") + fmt(v.duration); v.src = ""; };
   }), { rootMargin: "200px" });
-  $$(".dur").forEach(s => durIO.observe(s));
+  $$("[data-video] .dur").forEach(s => durIO.observe(s));
 
   /* ---------- Nav, reveal, counters, hero video ---------- */
   const nav = $("#nav");
