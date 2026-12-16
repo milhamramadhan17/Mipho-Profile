@@ -237,3 +237,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 
 #mbody iframe{width:min(1100px,92vw);aspect-ratio:16/9;height:auto;border:0;border-radius:10px;background:#000;display:block}
+.grid.reels{grid-template-columns:repeat(auto-fill,minmax(170px,1fr))}
+.card .thumb.reel{aspect-ratio:9/16}
+#mbody iframe.ig{width:min(400px,92vw);aspect-ratio:auto;height:min(760px,80vh);background:#fff}

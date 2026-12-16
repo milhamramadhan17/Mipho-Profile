@@ -111,3 +111,12 @@ const YOUTUBE = [
   { id: "w7tRE0vXCcc", g: "Simulasi TV kampus", t: "MMTC Media by Just Corp (on air)", d: "Siaran simulasi TV. Saya sebagai chief audio." },
   { id: "TkQoAgyLR4o", g: "Event MMTC TV", t: "Television Community Awards 2024", d: "Puncak acara TCA 2024 - Youforia. Saya sebagai kru audio." },
 ];
+
+// Reel Instagram @goenrock hasil magang YouRock Studio (saya sebagai camera operator)
+const REELS = [
+  { ig: "DMxh7b8B4UZ", t: "Godox RS60R", d: "Reel @goenrock, 31 Juli 2025." },
+  { ig: "DNN56FwBwlp", t: "Thypoch Simera-C", d: "Reel @goenrock, 11 Agustus 2025." },
+  { ig: "DNYMiByBSDp", t: "Hollyland Lark Max 2", d: "Reel @goenrock, 15 Agustus 2025." },
+  { ig: "DNx9Xjt5tiD", t: "OBSBOT Tail Air 2", d: "Reel @goenrock, 25 Agustus 2025." },
+  { ig: "DOGgvDCk3FQ", t: "PolarPro × McKinnon Gold Mist", d: "Reel @goenrock, 2 September 2025." },
+];

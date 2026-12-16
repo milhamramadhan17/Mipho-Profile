@@ -62,6 +62,12 @@
       <div class="meta"><small>${esc(x.g)}</small><h4>${esc(x.t)}</h4></div>
     </article>`).join("");
 
+  $("#reels").innerHTML = REELS.map(x => `
+    <article class="card" data-ig="${x.ig}" data-title="${esc(x.t)}" data-desc="${esc(x.d)} Saya sebagai camera operator.">
+      <div class="thumb reel"><img loading="lazy" src="media/foto/ig-${x.ig}.jpg" alt="${esc(x.t)}"><span class="dur">Reel</span></div>
+      <div class="meta"><small>Magang · Instagram</small><h4>${esc(x.t)}</h4></div>
+    </article>`).join("");
+
   /* ---------- Contact ---------- */
   const waText = encodeURIComponent("Halo Mipho, saya lihat portofoliomu dan ingin diskusi proyek.");
   $("#waBtn").href = `https://wa.me/${KONTAK.whatsapp}?text=${waText}`;
@@ -81,7 +87,9 @@
   const modal = $("#modal"), body = $("#mbody"), cap = $("#mcap");
   const open = el => {
     const t = el.dataset.title || "", d = el.dataset.desc || "";
-    body.innerHTML = el.dataset.yt
+    body.innerHTML = el.dataset.ig
+      ? `<iframe class="ig" src="https://www.instagram.com/reel/${el.dataset.ig}/embed/" allowfullscreen scrolling="no"></iframe>`
+      : el.dataset.yt
       ? `<iframe src="https://www.youtube-nocookie.com/embed/${el.dataset.yt}?autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`
       : el.dataset.video
       ? `<video src="${vid(el.dataset.video)}" poster="${poster(el.dataset.video)}" controls autoplay playsinline></video>`
@@ -91,7 +99,7 @@
   };
   const close = () => { modal.classList.remove("open"); body.innerHTML = ""; document.body.style.overflow = ""; };
   document.addEventListener("click", e => {
-    const el = e.target.closest("[data-video],[data-img],[data-yt]");
+    const el = e.target.closest("[data-video],[data-img],[data-yt],[data-ig]");
     if (el && !modal.contains(el)) { e.preventDefault(); open(el); }
   });
   $("#mx").onclick = close;
