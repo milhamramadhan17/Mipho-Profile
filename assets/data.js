@@ -80,20 +80,7 @@ const TIKTOK_LANDSCAPE = [
 
 const STARSTONE_SHOTS = ["starstone-01", "starstone-02", "starstone-03", "starstone-04", "starstone-05"];
 
-const APPS = [
-  { img: "gift-arena", t: "Gift Arena Live", d: "Game interaktif: setiap penonton yang kirim gift muncul jadi karakter chibi dan bertarung otomatis di layar live. 30 job, 30 skill, naik job sesuai total koin, papan juara. Keseimbangan diuji lewat ribuan simulasi.", c: ["HTML5 Canvas", "JavaScript", "TikFinity", "OBS", "Art & SFX orisinal"] },
-  { img: "word-detector", contain: true, video: "promo-word-detector", t: "Word Detector Live", d: "Kata yang diucapkan streamer langsung jadi teks animasi di layar, 5 gaya tampilan. Klik untuk lihat video promo 60 detik yang juga saya buat.", c: ["Speech recognition", "JavaScript", "5 style"] },
-  { img: "dual-subtitle", contain: true, t: "Dual Subtitle Live", d: "Subtitle dua bahasa secara langsung saat live, 10 gaya tampilan, cocok untuk streamer yang punya penonton luar negeri.", c: ["Live caption", "Terjemahan", "10 style"] },
-  { img: null, t: "Chat Satu-Satu", d: "Overlay chat TikTok LIVE yang masuk antrean dulu, lalu ditampilkan satu per satu di samping kepala streamer saat tombol NEXT ditekan. Ada mode demo, shortcut desktop, dan auto-reconnect.", c: ["Node.js", "TikTok LIVE connector", "Panel kontrol web"] },
-];
 
-const COVERS = [
-  ["overlay-neon-arcade", "Overlay Neon Arcade"], ["overlay-pastel-kawaii", "Overlay Pastel Kawaii"], ["overlay-sunset-fire", "Overlay Sunset Fire"], ["overlay-minimal-clean", "Overlay Minimal Clean"],
-  ["game-mmorpg-fantasia", "Overlay Game MMORPG"], ["game-moba-arena-legend", "Overlay Game MOBA"], ["game-battle-royale-dropzone", "Overlay Battle Royale"], ["game-arpg-abyss-gelap", "Overlay ARPG"], ["game-taktis-militer-ops", "Overlay Taktis"],
-  ["kit-promo-merah", "Kit Jualan Promo Merah"], ["kit-pink-beauty", "Kit Jualan Pink Beauty"], ["kit-hijau-segar", "Kit Jualan Hijau Segar"], ["kit-biru-gadget", "Kit Jualan Biru Gadget"],
-  ["jualan-skincare-glow", "Kit Skincare Glow"], ["jualan-makeup-glam", "Kit Makeup Glam"], ["jualan-alat-gym-power", "Kit Alat Gym"],
-  ["gift-arena-live", "Gift Arena Live"], ["dual-subtitle-live", "Dual Subtitle Live"], ["sfx-30-alert", "30 SFX Alert Live"],
-];
 
 const FOTO = [
   "f-jawa-1", "f-bw-frame", "f-couple-1", "f-veil", "f-henna", "f-jawa-3", "f-bw-pray", "f-flower",
@@ -102,8 +89,7 @@ const FOTO = [
 ];
 
 const PENGALAMAN = [
-  { w: "2026 · sekarang", t: "MiphoGame (TikTok)", d: "Membangun channel konten game Ragnarok & Albion Online, live streaming, dan tool interaktif untuk TikTok LIVE.", j: "Content creator" },
-  { w: "2026", t: "Produk digital TikTok LIVE", d: "Merancang 19 paket overlay, kit live jualan, 30 SFX, dan 4 tool interaktif (Gift Arena, Word Detector, Dual Subtitle, Chat Satu-Satu).", j: "Desainer & developer" },
+  { w: "2026 · sekarang", t: "MiphoGame (TikTok)", d: "Membangun channel konten game Ragnarok & Albion Online dan live streaming.", j: "Content creator" },
   { w: "Freelance", t: "Miphograf.id", d: "Foto & video wedding (Pati, Kulon Progo, dan lainnya), beauty shoot, foto potret studio, dan dokumentasi event.", j: "Fotografer & videografer" },
   { w: "Event", t: "After movie & company profile", d: "Srawung Siraja 2023, PAT 2023, Pasanggiri ASAD Sleman, FASS 2024, Company Profile KMM Daerah Yogyakarta.", j: "Videografer & editor" },
   { w: "Film pendek", t: "\"Tersirat\" · Nasa Production", d: "Film pendek karya Purana Dalu, disutradarai Rafi Ramadhani. Film lengkapnya tayang di YouTube.", j: "Produser", link: "https://www.youtube.com/watch?v=PPzSnBdiHqs" },

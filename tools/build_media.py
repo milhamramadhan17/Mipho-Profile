@@ -59,14 +59,9 @@ VIDEOS = [
     (Y + r"\Short Video\Chaos in Road Of Avalone tapi Kocak.mov", "albion-chaos-roa", 0, None),
     (Y + r"\Long Video\Like\Hadiah Undian 7k Like, Congrats for @muhammadMulyadi, druidic 4.4 buat anda.mov", "albion-giveaway-7k", 0, None),
     (Y + r"\Long Video\TIKTOK\POV Perang di ROA PART 3.mov", "albion-pov-roa", 0, 75),
-    (T + r"\Produk Digital\Promo_Word_Detector\Promo_Word_Detector_Live_60detik.mp4", "promo-word-detector", 0, None),
 ]
 
 EXTRA_IMAGES = [
-    (T + r"\Produk Digital\Gift_Arena_Live\Gift_Arena_Live\PREVIEW_Gift_Arena.png", "gift-arena"),
-    (T + r"\Produk Digital\Gift_Arena_Live\Gift_Arena_Live\PREVIEW_30_Job.png", "gift-arena-job"),
-    (T + r"\Produk Digital\Word_Detector_Live\Word_Detector_Live\PREVIEW_5_Style.png", "word-detector"),
-    (T + r"\Produk Digital\Dual_Subtitle_Live\Dual_Subtitle_Live\PREVIEW_10_Styles.png", "dual-subtitle"),
     (T + r"\Ngedit Kali yee\Hasil\Shadow Gear\thumbnail_shadow_gear.png", "shadow-gear-thumb"),
 ]
 
@@ -153,14 +148,6 @@ if __name__ == "__main__":
             photo(s, n)
         for s, n in EXTRA_IMAGES:
             photo(s, n, 1400)
-        for f in os.listdir(PRODUCTS):
-            if f.startswith("COVER_") and f.endswith(".png"):
-                n = f[6:-4].lower().replace("_", "-")
-                out = os.path.join(ROOT, "media", "produk", n + ".jpg")
-                if not os.path.exists(out):
-                    im = Image.open(os.path.join(PRODUCTS, f)).convert("RGB")
-                    im.thumbnail((720, 720), Image.LANCZOS)
-                    im.save(out, quality=82, optimize=True)
         for f in os.listdir(STARSTONE):
             if f.startswith("screenshot_0"):
                 out = os.path.join(ROOT, "media", "foto", "starstone-" + f[11:13] + ".jpg")

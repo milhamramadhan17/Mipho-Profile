@@ -44,17 +44,6 @@
   if (tt) { h.href = `https://www.tiktok.com/@${tt}`; $("#ttName").textContent = "@" + tt; }
   else { h.removeAttribute("href"); h.style.cursor = "default"; }
 
-  /* ---------- Apps & covers ---------- */
-  $("#apps").innerHTML = APPS.map(a => {
-    const shot = a.img
-      ? `<div class="shot ${a.contain ? "contain" : ""}" ${a.video ? `data-video="${a.video}" data-title="${esc(a.t)}" data-desc="Video promo 60 detik"` : `data-img="media/foto/${a.img}.jpg" data-title="${esc(a.t)}"`}><img loading="lazy" src="media/foto/${a.img}.jpg" alt="${esc(a.t)}"></div>`
-      : `<div class="shot" style="display:grid;place-items:center;cursor:default;background:linear-gradient(135deg,#17222b,#2a1320)"><div style="text-align:center;padding:30px">
-           <div style="display:inline-block;background:#fff;color:#111;padding:14px 20px;border-radius:18px 18px 18px 4px;font-weight:600;box-shadow:0 10px 30px rgba(0,0,0,.4)">budi_gaming: bang main bareng dong! 🙏</div>
-           <div style="margin-top:18px"><span class="btn btn-main btn-sm" style="cursor:default">NEXT ▶</span></div></div></div>`;
-    return `<article class="app rv">${shot}<div class="body"><h3>${esc(a.t)}</h3><p>${esc(a.d)}</p><div class="chips">${a.c.map(c => `<span>${esc(c)}</span>`).join("")}</div></div></article>`;
-  }).join("");
-  $("#covers").innerHTML = COVERS.map(([f, n]) => `<figure data-img="media/produk/${f}.jpg" data-title="${esc(n)}"><img loading="lazy" src="media/produk/${f}.jpg" alt="${esc(n)}"></figure>`).join("");
-
   /* ---------- Photos ---------- */
   $("#masonry").innerHTML = FOTO.map(f => `<figure class="rv" data-img="media/foto/${f}.jpg" data-title="Miphograf.id"><img loading="lazy" src="media/foto/${f}.jpg" alt="Foto karya Miphograf.id"></figure>`).join("");
 
