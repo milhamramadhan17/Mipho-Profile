@@ -81,7 +81,7 @@ const FOTO = [
 ];
 
 const PENGALAMAN = [
-  { w: "Jun – Sep 2025", t: "Magang · PT Sinemaji Karya Andara (YouRock Studio), Jakarta Selatan", d: "Mengoperasikan kamera untuk konten ulasan perangkat profesional, menyiapkan kamera, lighting, dan studio sebelum take. Proyek: in-depth review Lumix S1II, OBSBOT Tail 2 (kamera PTZR), Godox RS60R, Typoch Simera-C, Hollyland Lark Max 2, Polar Pro × McKinnon Gold Mist Filter.", j: "Camera operator" },
+  { w: "Jun – Sep 2025", t: "Magang · PT Sinemaji Karya Andara (YouRock Studio), Jakarta Selatan", d: "Magang di production house: menata kamera, lighting, setup studio, dan menyiapkan lokasi syuting untuk konten ulasan perangkat profesional. Proyek: Lumix S1II, OBSBOT Tail 2, Godox RS60R, Thypoch Simera-C, Hollyland Lark Max 2, PolarPro × McKinnon Gold Mist Filter.", j: "Kru produksi (production house)" },
   { w: "2022 · sekarang", t: "Freelance · Miphograf.id, Yogyakarta", d: "Foto & video dokumentasi pernikahan dan acara (Pati, Kulon Progo, dan lainnya), beauty shoot, serta pengambilan gambar dan editing video UKIN.", j: "Fotografer & videografer" },
   { w: "2026 · sekarang", t: "MiphoGame (TikTok)", d: "Membangun channel konten game Ragnarok & Albion Online dan live streaming.", j: "Content creator" },
   { w: "2023 – 2024", t: "MMTC TV · TV kampus, Sleman", d: "Terlibat di Refresh, Lensa Berita, TCA 2024, dan Goodies; mengemas program TV sampai siap tayang.", j: "Kru produksi" },
@@ -102,9 +102,9 @@ const PENDIDIKAN = [
 
 // Video YouTube: hasil magang (kanal GoenRock / YouRock Studio) dan siaran kampus
 const YOUTUBE = [
-  { id: "Zpw6UHs1srI", g: "Magang YouRock Studio", t: "Lumix S1II In-Depth Review", d: "Kanal Anggun Adi - GoenRock. Saya sebagai camera operator." },
-  { id: "chMGtyuUBwQ", g: "Magang YouRock Studio", t: "OBSBOT Tail 2 Review", d: "Kanal Anggun Adi - GoenRock. Saya sebagai camera operator." },
-  { id: "rFO1NHv_1TU", g: "Magang YouRock Studio", t: "Thypoch Simera C T1.5 Review", d: "Kanal Anggun Adi - GoenRock. Saya sebagai camera operator." },
+  { id: "Zpw6UHs1srI", g: "Magang YouRock Studio", t: "Lumix S1II In-Depth Review", d: "Kanal YouTube Anggun Adi - GoenRock. Kru produksi: penataan kamera, lighting, dan setup studio/lokasi syuting." },
+  { id: "chMGtyuUBwQ", g: "Magang YouRock Studio", t: "OBSBOT Tail 2 Review", d: "Kanal YouTube Anggun Adi - GoenRock. Kru produksi: penataan kamera, lighting, dan setup studio/lokasi syuting." },
+  { id: "rFO1NHv_1TU", g: "Magang YouRock Studio", t: "Thypoch Simera C T1.5 Review", d: "Kanal YouTube Anggun Adi - GoenRock. Kru produksi: penataan kamera, lighting, dan setup studio/lokasi syuting." },
   { id: "W2opK-9Yzcg", g: "Siaran TV kampus", t: "Indonesia Gencar Diskusi (talk show, on air)", d: "Praktik Manarita × Matekstosi semester 5. Saya sebagai technical director." },
   { id: "VbkGEd8unSg", g: "Siaran radio kampus", t: "Kawula Muda eps. Anak Rantau (on air)", d: "Program radio. Saya sebagai technical director." },
   { id: "LqEd-O8XTtM", g: "Drama radio kampus", t: "Drama Radio \"Hutan Bercerita\"", d: "Praktik gabungan Manaprodsi & Matekstosi 2024. Saya sebagai technical director." },
@@ -112,7 +112,7 @@ const YOUTUBE = [
   { id: "TkQoAgyLR4o", g: "Event MMTC TV", t: "Television Community Awards 2024", d: "Puncak acara TCA 2024 - Youforia. Saya sebagai kru audio." },
 ];
 
-// Reel Instagram @goenrock hasil magang YouRock Studio (saya sebagai camera operator)
+// Reel Instagram @goenrock hasil magang YouRock Studio
 const REELS = [
   { ig: "DMxh7b8B4UZ", t: "Godox RS60R", d: "Reel @goenrock, 31 Juli 2025." },
   { ig: "DNN56FwBwlp", t: "Thypoch Simera-C", d: "Reel @goenrock, 11 Agustus 2025." },

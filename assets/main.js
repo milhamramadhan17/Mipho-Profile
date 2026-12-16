@@ -56,16 +56,17 @@
   $("#edu").innerHTML = PENDIDIKAN.map(p => `
     <div class="tl rv"><span class="when">${esc(p.w)}</span><div><h4>${esc(p.t)}</h4><p>${esc(p.d)}</p></div><span class="job"></span></div>`).join("");
 
-  $("#yt").innerHTML = YOUTUBE.map(x => `
+  const ytCard = x => `
     <article class="card" data-yt="${x.id}" data-title="${esc(x.t)}" data-desc="${esc(x.d)}">
       <div class="thumb"><img loading="lazy" src="https://i.ytimg.com/vi/${x.id}/hqdefault.jpg" alt="${esc(x.t)}"><span class="dur">YouTube</span></div>
       <div class="meta"><small>${esc(x.g)}</small><h4>${esc(x.t)}</h4></div>
-    </article>`).join("");
-
+    </article>`;
+  $("#ytMagang").innerHTML = YOUTUBE.filter(x => x.g.startsWith("Magang")).map(ytCard).join("");
+  $("#ytKampus").innerHTML = YOUTUBE.filter(x => !x.g.startsWith("Magang")).map(ytCard).join("");
   $("#reels").innerHTML = REELS.map(x => `
-    <article class="card" data-ig="${x.ig}" data-title="${esc(x.t)}" data-desc="${esc(x.d)} Saya sebagai camera operator.">
+    <article class="card" data-ig="${x.ig}" data-title="${esc(x.t)}" data-desc="${esc(x.d)} Kru produksi: penataan kamera, lighting, dan setup studio/lokasi syuting.">
       <div class="thumb reel"><img loading="lazy" src="media/foto/ig-${x.ig}.jpg" alt="${esc(x.t)}"><span class="dur">Reel</span></div>
-      <div class="meta"><small>Magang · Instagram</small><h4>${esc(x.t)}</h4></div>
+      <div class="meta"><small>Instagram @goenrock</small><h4>${esc(x.t)}</h4></div>
     </article>`).join("");
 
   /* ---------- Contact ---------- */
