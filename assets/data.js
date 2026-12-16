@@ -30,10 +30,8 @@ const VIDEO = [
   { v: "ilm-judi-online", t: "ILM: Bahaya Judi Online", k: "film", d: "Iklan layanan masyarakat 50 detik, versi mastering audio." },
   { v: "am-srawung-siraja", t: "After Movie Srawung Siraja 2023", k: "event", cut: true, d: "Dokumentasi dan after movie event." },
   { v: "am-pat-2023", t: "After Movie PAT 2023 (Clasyik)", k: "event", cut: true, d: "After movie acara." },
-  { v: "am-pasanggiri", t: "After Movie Pasanggiri ASAD Sleman", k: "event", cut: true, d: "After movie lomba/pasanggiri." },
   { v: "am-fass-2024", t: "After Movie FASS 2024", k: "event", cut: true, d: "After movie event 2024." },
   { v: "am-great", t: "After Event \"Great\"", k: "event", cut: true, d: "Video rangkuman acara." },
-  { v: "timelapse-masjid", t: "Timelapse Masjid", k: "event", d: "Eksperimen timelapse." },
   { v: "wedding-aviani-wahyudi", t: "Aviani & Wahyudi, Cinematic Wedding (Pati)", k: "wedding", d: "Versi 1 menit. Pati, 1 Februari 2024." },
   { v: "wedding-yani-tarno", t: "Teaser Wedding Yani & Tarno (Kulon Progo)", k: "wedding", d: "Teaser cinematic wedding, 24 Januari 2024." },
   { v: "wedding-arum-imron", t: "Teaser Wedding Arum & Imron", k: "wedding", d: "Teaser cinematic wedding." },
@@ -46,14 +44,8 @@ const VIDEO = [
   { v: "mg-kamera", t: "Cara Menyimpan Kamera", k: "mg", d: "Explainer tips perawatan kamera." },
   { v: "mg-sampah", t: "Membuang Sampah Sembarangan", k: "mg", d: "Motion graphic lingkungan." },
   { v: "compro-kmm", t: "Company Profile KMM Daerah Yogyakarta", k: "konten", cut: true, d: "Video profil organisasi." },
-  { v: "mulungan-sabar", t: "Mulungan: Sabar dan Keporo Ngalah", k: "konten", cut: true, d: "Seri konten video Mulungan." },
-  { v: "mulungan-tabayun", t: "Mulungan: Tabayun", k: "konten", cut: true, d: "Seri konten video Mulungan." },
-  { v: "mulungan-mbontot", t: "Mbontot Mulungan", k: "konten", d: "Konten video pendek." },
-  { v: "good", t: "Good", k: "konten", d: "Video pendek." },
-  { v: "sortir-baju", t: "Sortir Baju", k: "konten", d: "Bagian dari rangkaian video Srawung Siraja." },
   { v: "obb", t: "Video Promo New Opening (15 detik)", k: "konten", d: "Iklan pendek untuk pembukaan kedai." },
   { v: "teaser-vertikal", t: "Teaser Vertikal", k: "konten", vert: true, d: "Teaser format 9:16." },
-  { v: "kampung-inggris", t: "Keakraban Kos Kampung Inggris Pare", k: "konten", vert: true, d: "Video vertikal kenangan kos di Pare." },
 ];
 
 const UNGGULAN = [
@@ -86,20 +78,19 @@ const STARSTONE_SHOTS = ["starstone-01", "starstone-02", "starstone-03", "starst
 const FOTO = [
   "f-jawa-1", "f-bw-frame", "f-couple-1", "f-veil", "f-henna", "f-jawa-3", "f-bw-pray", "f-flower",
   "f-ring", "f-forest", "f-jawa-2", "f-makeup", "f-akad-1", "f-groom", "f-bw-street", "f-akad-2",
-  "f-couple-3", "f-jawa-4", "f-bw-bride", "f-outdoor", "f-couple-2", "f-akad-3", "f-group",
+  "f-couple-3", "f-jawa-4", "f-bw-bride", "f-couple-2", "f-akad-3"
 ];
 
 const PENGALAMAN = [
   { w: "Jun – Sep 2025", t: "Magang · PT Sinemaji Karya Andara (YouRock Studio), Jakarta Selatan", d: "Mengoperasikan kamera untuk konten ulasan perangkat profesional, menyiapkan kamera, lighting, dan studio sebelum take. Proyek: in-depth review Lumix S1II, OBSBOT Tail 2 (kamera PTZR), Godox RS60R, Typoch Simera-C, Hollyland Lark Max 2, Polar Pro × McKinnon Gold Mist Filter.", j: "Camera operator" },
-  { w: "2022 · sekarang", t: "Freelance · Miphograf.id, Yogyakarta", d: "Foto & video dokumentasi pernikahan dan acara (Pati, Kulon Progo, dan lainnya), beauty shoot, foto potret, serta pengambilan gambar dan editing video UKIN.", j: "Fotografer & videografer" },
+  { w: "2022 · sekarang", t: "Freelance · Miphograf.id, Yogyakarta", d: "Foto & video dokumentasi pernikahan dan acara (Pati, Kulon Progo, dan lainnya), beauty shoot, serta pengambilan gambar dan editing video UKIN.", j: "Fotografer & videografer" },
   { w: "2026 · sekarang", t: "MiphoGame (TikTok)", d: "Membangun channel konten game Ragnarok & Albion Online dan live streaming.", j: "Content creator" },
   { w: "2023 – 2024", t: "MMTC TV · TV kampus, Sleman", d: "Terlibat di Refresh, Lensa Berita, TCA 2024, dan Goodies; mengemas program TV sampai siap tayang.", j: "Kru produksi" },
   { w: "Siaran 2023 – 2024", t: "Program on-air kampus", d: "Muziek Aziek (radio, 2023) · Serba-Serbi Gen-Z (variety show TV, 2023) · Kawula Muda Anak Rantau (radio, 2024) · Indonesia Gencar Diskusi (talk show TV, 2024) · Hutan Bercerita (drama radio, 2024).", j: "Technical director · switcher · PD" },
   { w: "Audio 2024 – 2025", t: "Kredit audio & pascaproduksi", d: "Carya Media (berita TV) · Refresh (program musik video) · Television Community Award 2024 · MMTC Media by Just Corp (simulasi TV) · Hidup di Tangan Sang Maestro (tugas akhir, operator audio & editor audio pascaproduksi).", j: "Chief audio · operator audio" },
-  { w: "Event", t: "After movie & company profile", d: "Srawung Siraja 2023, PAT 2023, Pasanggiri ASAD Sleman, FASS 2024, Company Profile KMM Daerah Yogyakarta.", j: "Videografer & editor" },
+  { w: "Event", t: "After movie & company profile", d: "Srawung Siraja 2023, PAT 2023, FASS 2024, Company Profile KMM Daerah Yogyakarta.", j: "Videografer & editor" },
   { w: "Film pendek", t: "\"Tersirat\" · Nasa Production", d: "Film pendek karya Purana Dalu, disutradarai Rafi Ramadhani. Film lengkapnya tayang di YouTube.", j: "Produser", link: "https://www.youtube.com/watch?v=PPzSnBdiHqs" },
   { w: "Film pendek", t: "Horor \"Togel\" · Purana Dalu", d: "Film pendek horor.", j: "Produser" },
-  { w: "Film pendek", t: "Horor \"00:00 AM\"", d: "Film pendek horor.", j: "Lighting & audioman" },
   { w: "Konten", t: "Solo Camping: Basulingga", d: "Konten untuk tempat sewa alat mendaki/camping di Temanggung.", j: "Sutradara" },
   { w: "2019 – 2020", t: "Wakil Ketua Buku Tahunan · SMK Gading Mangu, Jombang", d: "Membantu ketua panitia mengoordinasikan tim kreatif, dokumentasi visual, dan operasional.", j: "Organisasi" },
   { w: "Bootcamp", t: "Binar Academy · Back End Java", d: "Menyelesaikan Challenge Gold dan Challenge Platinum (kelompok).", j: "Peserta" },

@@ -18,21 +18,13 @@ VIDEOS = [
     (P + r"\Film Pendek\M. Ilham Ramadhan_Wayang Uwuh.mp4", "wayang-uwuh", 150, 75),
     (P + r"\ILM Judi Online\ILM 1 - Judi Online v2 (Mastering).mov", "ilm-judi-online", 0, None),
     (P + r"\Video\COMPANY PROFILE KMM DAERAH YOGYA 1.mov", "compro-kmm", 0, 90),
-    (P + r"\Video\Mulungan - Sabar dan keporo ngalah.mp4", "mulungan-sabar", 0, 80),
-    (P + r"\Video\Tabayun - Mulungan.mp4", "mulungan-tabayun", 0, 80),
-    (P + r"\Video\Mbontot Mulungan.mp4", "mulungan-mbontot", 0, None),
     # Event & after movie
     (P + r"\Video\After Movie - PAT 2023 (CLASYIK).mov", "am-pat-2023", 0, 90),
-    (P + r"\Video\AFTER MOVIE PASANGGIRI ASAD SLEMAN.mov", "am-pasanggiri", 0, 90),
     (P + r"\Video\After Movie Srawung Siraja 2023.mov", "am-srawung-siraja", 0, 90),
     (P + r"\Video\FASS 2024.mov", "am-fass-2024", 0, 90),
     (P + r"\Video\After event Great.mp4", "am-great", 0, 90),
-    (P + r"\Video\Good.mp4", "good", 0, None),
-    (P + r"\Video\Sortir Baju.mov", "sortir-baju", 0, None),
     (P + r"\Video\OBB FInish.mp4", "obb", 0, None),
-    (P + r"\Video\Timelapse\TimeLapse mAsjid.mp4", "timelapse-masjid", 0, None),
     (P + r"\Video\Teaser.mov", "teaser-vertikal", 0, None),
-    (P + r"\Video\Keakraban Kos Kampung Inggris Pare.mp4", "kampung-inggris", 0, None),
     # Wedding
     (P + r"\Wedding Video\Aviani & Wahyudi - Cinematic Wedding Video (Pati, 1 Febuari 2024) (1 mENIT).mov", "wedding-aviani-wahyudi", 0, None),
     (P + r"\Wedding Video\Teaser Wedding Yani & Tarno.mov", "wedding-yani-tarno", 0, None),
@@ -67,9 +59,7 @@ EXTRA_IMAGES = [
 
 W = P + r"\Wedding Video"
 PHOTOS = [
-    (r"D:\.Zona Creativitas\Galeri\Sabila Project\Rama\IHR_0777.JPG", "mipho-1"),
-    (r"D:\.Zona Creativitas\Galeri\Sabila Project\Rama\IHR_0779.JPG", "mipho-2"),
-    (r"D:\.Zona Creativitas\Galeri\Sabila Project\Rama\IHR_0783.JPG", "mipho-3"),
+    (r"D:\.Ngelamar Kerja\Foto.jpeg", "mipho"),
     (W + r"\Wedding - Cindy & Ridho\Group 15.png", "f-jawa-1"),
     (W + r"\Wedding - Cindy & Ridho\Group 16.png", "f-jawa-2"),
     (W + r"\Wedding - Cindy & Ridho\Group 2.png", "f-jawa-3"),
@@ -91,8 +81,6 @@ PHOTOS = [
     (W + r"\Wedding K & S Photos Edited\Akad + Sungkem\K & S (11 of 59).jpg", "f-akad-1"),
     (W + r"\Wedding K & S Photos Edited\Akad + Sungkem\K & S (28 of 59).jpg", "f-akad-2"),
     (W + r"\Wedding K & S Photos Edited\Akad + Sungkem\K & S (6 of 59).jpg", "f-akad-3"),
-    (r"D:\.Zona Creativitas\Galeri\Sabila Project\WO\mixx (12).jpg", "f-outdoor"),
-    (r"D:\.Zona Creativitas\Galeri\Sabila Project\WO\mixx (18).jpg", "f-group"),
 ]
 
 PRODUCTS = r"E:\Tiktok STD\Produk Digital\Bahan_Listing"

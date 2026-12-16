@@ -8,8 +8,8 @@ CLIPS = [  # (video, detik mulai) masing-masing 3 detik
     ("tersirat-trailer", 10), ("am-srawung-siraja", 20), ("wedding-aviani-wahyudi", 15),
     ("mg-overthinking", 12), ("am-fass-2024", 30), ("wedding-yani-tarno", 25),
     ("am-pat-2023", 40), ("wayang-uwuh", 30), ("compro-kmm", 20), ("mg-drugs", 10),
-    ("am-pasanggiri", 25), ("wedding-arum-imron", 30), ("mulungan-sabar", 30),
-    ("ilm-judi-online", 20), ("timelapse-masjid", 4),
+    ("am-srawung-siraja", 60), ("wedding-arum-imron", 30), ("mg-privasi", 20),
+    ("ilm-judi-online", 20), ("am-great", 40),
 ]
 MUSIC = ("wedding-aviani-wahyudi", 0)
 L = 3
